@@ -1,0 +1,210 @@
+/* الخلفية العامة والتدرج اللوني */
+.home-container {
+  background: linear-gradient(180deg, #16110e 0%, #0b0b0b 40%, #0b0b0b 100%);
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.text-muted {
+  color: #9ca3af !important;
+}
+
+/* تظبيط اتجاه الصف في بوتستراب للغة العربية */
+.row {
+  direction: rtl;
+}
+
+/* Hero Section */
+.hero-badge {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  font-size: 13px;
+  color: #d1d5db;
+}
+
+.hero-badge .dot {
+  width: 8px;
+  height: 8px;
+  background-color: #f97316;
+  border-radius: 50%;
+}
+
+.hero-title .highlight {
+  color: #f97316;
+}
+
+/* الأزرار مع Transition و Scale */
+.btn-primary {
+  background-color: #f97316;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #ea580c;
+  transform: scale(1.05);
+}
+
+.btn-secondary {
+  background-color: #161616;
+  color: #fff;
+  border: 1px solid #2a2a2a;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #222222;
+  border-color: #f97316;
+  transform: scale(1.05);
+}
+
+
+/* العناوين والأزرار الفرعية */
+.section-tag {
+  color: #f97316;
+  font-size: 13px;
+  font-weight: bold;
+  background: rgba(249, 115, 22, 0.1);
+  padding: 4px 14px;
+  border-radius: 20px;
+}
+
+.view-all-btn {
+  background: transparent;
+  border: none;
+  color: #f97316;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.view-all-btn:hover {
+  opacity: 0.85;
+  transform: translateX(-4px);
+}
+
+/* كروت المقالات المختارة */
+.article-card {
+  background-color: #121212;
+  border: 1px solid #1f1f1f;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  text-align: right;
+}
+.article-card:hover {
+  transform: scale(1.02);
+  border-color: #f97316;
+  box-shadow: 0 10px 30px rgba(249, 115, 22, 0.12);
+}
+
+.article-img-side img {
+  transition: transform 0.5s ease;
+}
+
+.article-card:hover .article-img-side img {
+  transform: scale(1.08);
+}
+
+.featured-badge {
+  background-color: #f97316;
+  color: #fff;
+  font-size: 11px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  z-index: 2;
+}
+
+.dot-orange {
+  width: 6px;
+  height: 6px;
+  background-color: #f97316;
+  border-radius: 50%;
+}
+
+
+
+/* شارات التصنيفات */
+.category-badge {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.category-badge.purple {
+  background-color: rgba(168, 85, 247, 0.15);
+  color: #c084fc;
+}
+
+.category-badge.blue {
+  background-color: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+}
+
+.category-badge.dark {
+  background-color: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(5px);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 2;
+}
+
+/* كروت أحدث المقالات */
+
+
+/* كروت التصنيفات */
+.category-box {
+  background-color: #121212;
+  border: 1px solid #1f1f1f;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.category-box:hover {
+  transform: scale(1.05);
+  border-color: #f97316;
+  background-color: #161616;
+}
+
+.cat-icon {
+  color: #f97316;
+}
+
+/* النشرة الإخبارية */
+.newsletter-card {
+  background-color: #121212;
+  border: 1px solid #1f1f1f;
+}
+
+.newsletter-icon {
+  color: #f97316;
+}
+
+.newsletter-form input::placeholder {
+  color: #6b7280;
+}
+
+.newsletter-form input:focus {
+  border-color: #f97316 !important;
+  box-shadow: 0 0 0 0.2rem rgba(249, 115, 22, 0.25) !important;
+}

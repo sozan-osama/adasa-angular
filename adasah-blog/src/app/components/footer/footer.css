@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background-color: #0d0d0d;
+  color: #ffffff;
+}
+
+.site-footer {
+  background-color: #0d0d0d;
+  background-image: radial-gradient(circle at 75% 40%, rgba(255, 102, 0, 0.04) 0%, transparent 45%);
+  padding-top: 70px;
+  border-top: 1px solid #1a1a1a;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* توزيع الأعمدة */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.4fr;
+  gap: 40px;
+  padding-bottom: 60px;
+}
+
+/* قسم الشعار */
+.brand-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.logo-box {
+  width: 42px;
+  height: 42px;
+  background-color: #ff5e00;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 800;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(255, 94, 0, 0.35);
+}
+
+.brand-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.brand-desc {
+  color: #777777;
+  font-size: 14.5px;
+  line-height: 1.8;
+  margin-bottom: 24px;
+  max-width: 300px;
+}
+
+/* أيقونات التواصل الاجتماعي */
+.social-links {
+  display: flex;
+  gap: 10px;
+}
+
+.social-links a {
+  width: 38px;
+  height: 38px;
+  background-color: #161616;
+  border: 1px solid #242424;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888888;
+  text-decoration: none;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  background-color: #ff5e00;
+  border-color: #ff5e00;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* عناوين الأعمدة والخط البرتقالي بجانبها */
+.footer-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-title::before {
+  content: '';
+  display: inline-block;
+  width: 18px;
+  height: 2px;
+  background: linear-gradient(90deg, #ff9900, #ff5e00);
+  border-radius: 2px;
+}
+
+/* قوائم الروابط */
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 14px;
+}
+
+.footer-links a {
+  color: #777777;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ff5e00;
+}
+
+/* النشرة البريدية */
+.newsletter-desc {
+  color: #777777;
+  font-size: 14.5px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.newsletter-form input {
+  width: 100%;
+  padding: 14px 18px;
+  background-color: #161616;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.newsletter-form input::placeholder {
+  color: #555555;
+}
+
+.newsletter-form input:focus {
+  border-color: #ff5e00;
+}
+
+.newsletter-form button {
+  width: 100%;
+  padding: 14px;
+  background-color: #ff5e00;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: #e05200;
+  transform: translateY(-1px);
+}
+
+/* الشريط السفلي */
+.footer-bottom {
+  border-top: 1px solid #1a1a1a;
+  padding: 24px 0;
+}
+
+.bottom-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.copyright {
+  color: #666666;
+  font-size: 14px;
+}
+
+.legal-links {
+  display: flex;
+  gap: 24px;
+}
+
+.legal-links a {
+  color: #666666;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.legal-links a:hover {
+  color: #ffffff;
+}
+
+/* التجاوب مع الشاشات المتوسطة والصغيرة */
+@media (max-width: 992px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .bottom-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+}

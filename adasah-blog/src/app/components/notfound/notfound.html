@@ -1,0 +1,34 @@
+<div class="not-found-container d-flex align-items-center justify-content-center text-center" dir="rtl">
+  <div class="container py-5">
+    
+    <!-- رقم الخطأ مع تأثير بصري بارز -->
+    <div class="error-code-wrapper mb-3">
+      <span class="error-code fw-bold">404</span>
+    </div>
+
+    <!-- كبسولة التنبيه -->
+    <div class="not-found-badge d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-4">
+      <span class="dot"></span> الصفحة غير موجودة
+    </div>
+
+    <!-- العنوان والوصف -->
+    <h1 class="fw-bold display-5 mb-3 text-white">
+      عذراً، يبدو أنك ضللت <span class="highlight">العدسة!</span>
+    </h1>
+    
+    <p class="text-muted mx-auto mb-5" style="max-width: 500px;">
+      الصفحة التي تبحث عنها قد تكون انتقلت لمكان آخر، أو تم حذفها، أو أنك كتبتها بشكل خاطئ في الرابط.
+    </p>
+
+    <!-- الأزرار للتوجيه السريع -->
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+      <a routerLink="/" class="btn-primary-custom text-decoration-none px-4 py-2 rounded-pill fw-bold d-inline-flex align-items-center gap-2">
+        <i class="fas fa-home"></i> العودة للرئيسية
+      </a>
+      <a routerLink="/blog" class="btn-dark-custom text-decoration-none px-4 py-2 rounded-pill fw-bold d-inline-flex align-items-center gap-2">
+        <i class="fas fa-book-open"></i> تصفح المدونة
+      </a>
+    </div>
+
+  </div>
+</div>

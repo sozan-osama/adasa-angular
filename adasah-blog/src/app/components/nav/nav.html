@@ -1,0 +1,37 @@
+<nav class="navbar-container navbar-expand-lg fixed-top" >
+  <!-- الجانب الأيسر: زر "ابدأ القراءة" وأيقونة البحث -->
+  <div class="nav-left">
+    <button class="start-btn">ابدأ القراءة</button>
+    <div class="search-icon-wrapper">
+      <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- الجانب الأوسط: الروابط (الرئيسية، المدونة، من نحن) -->
+  <div class="nav-links-pill">
+    <a routerLink="home" routerLinkActive="active" class="nav-link active">الرئيسية</a>
+    <a routerLink="blog" routerLinkActive="active" class="nav-link">المدونة</a>
+    <a routerLink="about" routerLinkActive="active" class="nav-link">من نحن</a>
+  </div>
+
+  <!-- الجانب الأيمن: الشعار (اسم الموقع واللوجو) -->
+  <div class="nav-brand">
+    <div class="brand-text">
+      <span class="brand-title">عدسة</span>
+      <span class="brand-subtitle">عالم التصوير الفوتوغرافي</span>
+    </div>
+    <div class="brand-logo">
+      <!-- أيقونة الكاميرا الاحترافية -->
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"></circle>
+        <circle cx="12" cy="12" r="4"></circle>
+        <line x1="12" y1="2" x2="12" y2="4"></line>
+        <line x1="12" y1="20" x2="12" y2="22"></line>
+        <line x1="2" y1="12" x2="4" y2="12"></line>
+        <line x1="20" y1="12" x2="22" y2="12"></line>
+      </svg>
+    </div>
+  </div>
+</nav>

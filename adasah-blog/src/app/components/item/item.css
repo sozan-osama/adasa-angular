@@ -1,0 +1,17 @@
+.stat-card {
+      color: #f97316 ;
+
+  background-color: #121212;
+  border: 1px solid #1f1f1f;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: scale(1.06);
+  border-color: #f97316;
+}
+
+.stat-icon {
+  font-size: 20px;
+  color: #f97316;
+}

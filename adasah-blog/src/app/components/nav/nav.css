@@ -1,0 +1,109 @@
+/* تصميم النافبار العام */
+.navbar-container {
+  background-color: #121212; /* لون خلفية داكن جداً زي الصورة */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  direction: rtl; /* عشان الترتيب بالعربي من اليمين لليسار */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-bottom: 1px solid #222;
+}
+
+/* 1. تصميم الجانب الأيسر (الزر وأيقونة البحث) */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.start-btn {
+  background-color: #f97316; /* لون برتقالي مميز */
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #ea580c;
+}
+
+.search-icon-wrapper {
+  color: #9ca3af;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* 2. تصميم الروابط (الكبسولة السوداء اللي في النص) */
+.nav-links-pill {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+  border-radius: 40px;
+  gap: 5px;
+}
+
+.nav-link {
+  color: #9ca3af;
+  text-decoration: none;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+}
+
+/* التاب النشط (الرئيسية في الصورة ملونة بالبرتقالي) */
+.nav-link.active {
+  background-color: #f97316;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* 3. تصميم الجانب الأيمن (الشعار واللوجو) */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left; /* أو right حسب الرغبة، في الصورة الكلام تحت بعضه مرتب */
+}
+
+.brand-title {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.brand-subtitle {
+  color: #f97316; /* اللون البرتقالي المكتوب به عالم التصوير الفوتوغرافي */
+  font-size: 11px;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

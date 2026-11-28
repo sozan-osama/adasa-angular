@@ -1,0 +1,14 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+/* إلغاء الهوامش الافتراضية وتثبيت الخلفية السوداء لكل المشروع */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0b0b; /* نفس لون خلفية الموقع الداكنة */
+  color: #ffffff;
+  width: 100%;
+  overflow-x: hidden; /* لمنع أي حركة أفقية غير مقصودة */
+}/* You can add global styles to this file, and also import other style files */
+
+
+

@@ -1,0 +1,79 @@
+/* الخلفية العامة متناسقة مع الهوية الداكنة وشبكة الـ Grid */
+.not-found-container {
+  background: 
+    linear-gradient(180deg, rgba(11, 11, 11, 0.2) 0%, #0b0b0b 100%),
+    radial-gradient(circle at center, rgba(249, 115, 22, 0.15) 0%, transparent 65%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 45px 45px, 45px 45px;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: calc(100vh - 100px);
+  overflow-x: hidden;
+}
+
+.text-muted {
+  color: #9ca3af !important;
+}
+
+/* تصميم رقم 404 البارز */
+.error-code {
+  font-size: 110px;
+  font-weight: 900;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 50%, #c2410c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1;
+  text-shadow: 0 15px 35px rgba(249, 115, 22, 0.25);
+}
+
+/* الكبسولة (Badge) */
+.not-found-badge {
+  background-color: rgba(249, 115, 22, 0.12);
+  border: 1px solid rgba(249, 115, 22, 0.35);
+  color: #f97316;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 18px !important;
+}
+
+.not-found-badge .dot {
+  width: 7px;
+  height: 7px;
+  background-color: #f97316;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.highlight {
+  color: #f97316;
+}
+
+/* الأزرار المخصصة */
+.btn-primary-custom {
+  background-color: #f97316;
+  color: #ffffff;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+  background-color: #ea580c;
+  color: #ffffff;
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(249, 115, 22, 0.25);
+}
+
+.btn-dark-custom {
+  background-color: #121212;
+  color: #ffffff;
+  border: 1px solid #2a2a2a;
+  transition: all 0.3s ease;
+}
+
+.btn-dark-custom:hover {
+  background-color: #1a1a1a;
+  border-color: #f97316;
+  color: #f97316;
+  transform: scale(1.05);
+}

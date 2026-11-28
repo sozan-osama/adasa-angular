@@ -1,0 +1,28 @@
+          <div class="latest-card h-100 rounded-4 overflow-hidden d-flex flex-column justify-content-between">
+            <div>
+              <div class="latest-img-wrapper position-relative">
+                <span class="category-badge dark position-absolute top-0 end-0 m-3">{{ post.category }}</span>
+                <img [src]="post.image" [alt]="post.title" class="w-100 object-fit-cover" style="height: 200px;">
+              </div>
+              <div class="latest-content p-4">
+                <div class="latest-meta my-txt small mb-2">
+                  <span><i class="far fa-clock"></i> {{ post.readTime }}</span>
+                  <span class="mx-1">•</span>
+                  <span>{{ post.date }}</span>
+                </div>
+                <h3 class="h5 fw-bold text-white mb-2">{{ post.title }}</h3>
+                <p class="my-txt small mb-4">{{ post.excerpt }}</p>
+              </div>
+            </div>
+            
+            <div class="latest-footer p-4 pt-0 d-flex align-items-center justify-content-between border-top border-dark mt-auto">
+              <div class="author-info d-flex align-items-center gap-2">
+                <img [src]="post.author.avatar" [alt]="post.author.name" class="rounded-circle" style="width: 38px; height: 38px; object-fit: cover;">
+                <div>
+                  <span class="author-name fw-bold small text-white p-3">{{ post.author.name }}</span>
+                  <span class="author-title my-txt " style="font-size: 11px;">{{ post.author.role }}</span>
+                </div>
+              </div>
+              <button class="arrow-btn"><i class="fas fa-arrow-left"></i></button>
+            </div>
+          </div>

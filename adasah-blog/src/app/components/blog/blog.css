@@ -1,0 +1,200 @@
+/* الخلفية العامة */
+.blog-container {
+  background-color: #0b0b0b;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.text-muted {
+  color: #9ca3af !important;
+}
+
+/* الهيدر مع التدرج اللوني والشبكة المربعات (Grid + Gradient) */
+.blog-hero {
+  background: 
+    linear-gradient(180deg, rgba(11, 11, 11, 0.1) 0%, #0b0b0b 100%),
+    radial-gradient(circle at 50% 45%, rgba(249, 115, 22, 0.18) 0%, transparent 60%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 45px 45px, 45px 45px;
+  border-bottom: 1px solid #1f1f1f;
+  padding: 80px 0 60px;
+}
+
+/* تصميم كبسولة "مدونتنا" المظبوط زي الصورة بالظبط */
+.blog-badge {
+  background-color: rgba(249, 115, 22, 0.12);
+  border: 1px solid rgba(249, 115, 22, 0.35);
+  color: #f97316;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 18px !important;
+  box-shadow: 0 0 20px rgba(249, 115, 22, 0.1);
+}
+
+.blog-badge .dot {
+  width: 7px;
+  height: 7px;
+  background-color: #f97316;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.blog-badge i {
+  font-size: 14px;
+  color: #f97316;
+}
+
+.blog-title .highlight {
+  color: #f97316;
+}
+
+/* تظبيط صف الفلاتر والبحث */
+.filter-search-section .row {
+  direction: rtl;
+}
+
+/* أزرار الفلاتر */
+.filter-btn {
+  background-color: #121212;
+  color: #9ca3af;
+  border: 1px solid #1f1f1f;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.filter-btn:hover, .filter-btn.active {
+  background-color: #f97316;
+  color: #fff;
+  border-color: #f97316;
+  transform: scale(1.05);
+}
+
+/* خانة البحث */
+.search-box input {
+  background-color: #121212 !important;
+  border: 1px solid #1f1f1f !important;
+  color: #fff !important;
+}
+
+.search-box input::placeholder {
+  color: #6b7280;
+}
+
+.search-box input:focus {
+  border-color: #f97316 !important;
+  box-shadow: 0 0 0 0.2rem rgba(249, 115, 22, 0.25) !important;
+}
+
+/* أزرار طريقة العرض */
+.view-mode-btn {
+  background-color: #121212;
+  color: #9ca3af;
+  border: 1px solid #1f1f1f;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.view-mode-btn:hover, .view-mode-btn.active {
+  background-color: #f97316;
+  color: #fff;
+  border-color: #f97316;
+}
+
+/* تصميم الكروت */
+.latest-card {
+  background-color: #121212;
+  border: 1px solid #1f1f1f;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  text-align: right;
+}
+
+.latest-card:hover {
+  transform: scale(1.03);
+  border-color: #f97316;
+  box-shadow: 0 10px 30px rgba(249, 115, 22, 0.15);
+}
+
+.latest-img-wrapper {
+  overflow: hidden;
+}
+
+.latest-img-wrapper img {
+  transition: transform 0.5s ease;
+}
+
+.latest-card:hover .latest-img-wrapper img {
+  transform: scale(1.08);
+}
+
+.category-badge.dark {
+  background-color: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(5px);
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 2;
+}
+
+.arrow-btn {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  color: #f97316;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.latest-card:hover .arrow-btn {
+  background-color: #f97316;
+  color: #fff;
+  border-color: #f97316;
+  transform: scale(1.1);
+}
+
+/* أزرار الصفحات (Pagination) */
+.page-btn {
+  background-color: #121212;
+  color: #9ca3af;
+  border: 1px solid #1f1f1f;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.page-btn:hover, .page-btn.active {
+  background-color: #f97316;
+  color: #fff;
+  border-color: #f97316;
+  transform: scale(1.1);
+}
+/* لما تعملي هفر على الكارت، عنوان المقال (h3) يتحول لونه للبرتقالي المطلوب */
+.latest-card:hover .latest-content h3 {
+  color: #FF6900 !important;
+  transition: color 0.3s ease;
+}

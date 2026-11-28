@@ -1,0 +1,127 @@
+<div class="about-container p-5" dir="rtl">
+
+  <!-- 1. الهيدر الرئيسي (Hero Section) -->
+  <section class="about-hero text-center py-5">
+    <div class="container py-4">
+      
+      <div class="about-badge d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-4">
+        <span class="dot"></span> من نحن
+      </div>
+
+      <h1 class="about-title fw-bold display-4 mb-3">
+        مهمتنا هي <span class="highlight">الإعلام والإلهام</span>
+      </h1>
+      
+      <p class="about-subtitle text-muted mx-auto mb-5" style="max-width: 700px;">
+        مدونة متخصصة في فن التصوير الفوتوغرافي، نشارك معكم أسرار المحترفين ونصائح عملية لتطوير مهاراتكم. نحن شغوفون بمشاركة المعرفة ومساعدة المصورين على تنمية مهاراتهم من خلال محتوى عالي الجودة.
+      </p>
+
+      <!-- كروت الإحصائيات -->
+      <div class="row g-3 justify-content-center">
+    @for (stat of stats; track stat.label) {
+    <div class="col-6 col-md-3">
+      <app-item 
+        [icon]="stat.icon" 
+        [number]="stat.number" 
+        [label]="stat.label">
+      </app-item>
+    </div>
+  }
+        <div class="col-6 col-md-3">
+          <div class="stat-card p-4 rounded-4 text-center">
+            <div class="stat-icon mb-2"><i class="fas fa-pen-nib"></i></div>
+            <div class="stat-number fw-bold fs-3">50+</div>
+            <div class="stat-label text-muted small">كاتب خبير</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card p-4 rounded-4 text-center">
+            <div class="stat-icon mb-2"><i class="fas fa-newspaper"></i></div>
+            <div class="stat-number fw-bold fs-3">500+</div>
+            <div class="stat-label text-muted small">مقالة منشورة</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card p-4 rounded-4 text-center">
+            <div class="stat-icon mb-2"><i class="fas fa-users"></i></div>
+            <div class="stat-number fw-bold fs-3">2 مليون+</div>
+            <div class="stat-label text-muted small">قارئ شهرياً</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 2. قسم قيمنا (Our Values) -->
+  <section class="container my-5 py-4 text-center">
+    <div class="section-header mb-5">
+      <h2 class="fw-bold fs-2 mb-2"><span class="text-orange">|</span> قيمنا <span class="text-orange">|</span></h2>
+      <p class="text-muted small">المبادئ التي توجه كل ما نقوم بإنشائه</p>
+    </div>
+
+    <div class="row g-4">
+@for (val of values; track val.title) {
+    <div class="col-6 col-md-3">
+      <div class="value-card p-4 rounded-4 text-center h-100" [class.active-value]="val.active">
+        <div class="value-icon fs-3 mb-3"><i [class]="val.icon"></i></div>
+        <h3 class="h5 fw-bold mb-2">{{ val.title }}</h3>
+        <p class="text-muted small mb-0">{{ val.desc }}</p>
+      </div>
+    </div>
+  }
+    </div>
+  </section>
+
+  <!-- 3. قسم تعرف على كتابنا (فريق العمل بالكامل ديناميكياً) -->
+  <section class="container my-5 py-4 text-center">
+    <div class="section-header mb-5">
+      <div class="about-badge d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-3">
+        <span class="dot"></span> فريقنا
+      </div>
+      <h2 class="fw-bold display-6 mb-2">تعرف على كتابنا</h2>
+      <p class="text-muted small">فريقنا من المصورين والكتاب ذوي الخبرة شغوفون بمشاركة معرفتهم مع المجتمع.</p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      
+      @for (author of authors; track author.name) {
+        <div class="col">
+          <div class="author-card p-4 rounded-4 text-center h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="author-img-wrapper position-relative mx-auto mb-3" style="width: 90px; height: 90px;">
+                <img [src]="author.avatar" [alt]="author.name" class="rounded-circle w-100 h-100 object-fit-cover border border-secondary">
+                <span class="status-dot position-absolute bottom-0 end-0"></span>
+              </div>
+              <h3 class="h5 fw-bold text-white mb-1">{{ author.name }}</h3>
+              <span class="author-role text-orange small d-block mb-3">{{ author.role }}</span>
+            </div>
+            <div class="social-links d-flex justify-content-center gap-2 pt-3 border-top border-dark">
+              <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+              <a href="#" class="social-btn"><i class="fab fa-x-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      }
+
+    </div>
+  </section>
+
+  <!-- 4. القسم السفلي للتواصل (CTA Banner) -->
+  <section class="container my-5 pb-5">
+    <div class="cta-banner p-5 rounded-4 text-center mx-auto text-white" style="max-width: 950px;">
+      <h2 class="fw-bold mb-3">لديك أسئلة؟ دعنا نتحدث!</h2>
+      <p class="text-light opacity-75 small mb-4 mx-auto" style="max-width: 600px;">
+        نحب أن نسمع منك. سواء كان لديك سؤال حول محتوانا، أو تريد المساهمة، أو تريد فقط إلقاء التحية، لا تتردد في التواصل.
+      </p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <button class="btn-primary-custom px-4 py-2 rounded-pill fw-bold" routerLink="/blog">تصفح المقالات</button>
+        <button class="btn-dark-custom px-4 py-2 rounded-pill fw-bold d-inline-flex align-items-center gap-2">
+          <i class="far fa-envelope"></i> تواصل معنا
+        </button>
+      </div>
+    </div>
+  </section>
+
+</div>
